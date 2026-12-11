@@ -8,8 +8,6 @@ database, and tests how well **size** (population, land area, density) predicts
 **wealth** (GDP per capita, income group). It compares size against geography
 and development indicators using cross-validated ML models.
 
-📄 **Full write-up:** [REPORT.md](REPORT.md)
-
 ## Pipeline
 
 ```
